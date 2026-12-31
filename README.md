@@ -18,3 +18,4 @@ Exploration de [Nashpy](https://nashpy.readthedocs.io/en/stable/) (théorie des 
 ```bash
 pip install nashpy
 ```
+teststts
