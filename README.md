@@ -15,7 +15,22 @@ Exploration de [Nashpy](https://nashpy.readthedocs.io/en/stable/) (théorie des 
 
 ## Installation
 
+Python 3.12. Créer un environnement virtuel puis installer les dépendances (mêmes versions pour tout le monde) :
+
 ```bash
-pip install nashpy
+python -m venv .venv
 ```
+
+Activer l'environnement :
+
+- Windows : `.venv\Scripts\activate`
+- macOS / Linux : `source .venv/bin/activate`
+
+Puis :
+
+```bash
+pip install -r requirements.txt
+```
+
+Le dossier `.venv/` reste en local (il est dans le `.gitignore`).
 teststts

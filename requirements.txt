@@ -1,0 +1,4 @@
+nashpy==0.0.43
+numpy==2.6.0
+matplotlib==3.11.2
+ipykernel==7.4.0
